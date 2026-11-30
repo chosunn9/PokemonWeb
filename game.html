@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokemon Introduce Web - 게임</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="wrapper">
+    <header id="top">
+      <h1><a href="index.html">Pokemon</a></h1>
+      <p>입문자를 위한 포켓몬 IP 한눈에 보기 (Introduce Web)</p>
+    </header>
+
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">메인</a></li>
+        <li><a href="ip.html">IP 소개</a></li>
+        <li><a href="anime.html">애니</a></li>
+        <li><a href="game.html" class="active">게임</a></li>
+        <li><a href="culture.html">문화</a></li>
+        <li><a href="etc.html">기타</a></li>
+      </ul>
+    </nav>
+
+    <div id="middle">
+      <main id="left">
+        <h2 class="page-title">포켓몬 게임 가이드 (닌텐도 / TCG / 기타)</h2>
+
+        <!-- 카테고리 필터 -->
+        <div class="tab-group">
+          <button type="button" class="tab-btn active-tab" onclick="filterCategory('all', this)">전체 보기</button>
+          <button type="button" class="tab-btn" onclick="filterCategory('nintendo', this)">닌텐도 게임 (세대별)</button>
+          <button type="button" class="tab-btn" onclick="filterCategory('tcg', this)">카드게임 (TCG)</button>
+          <button type="button" class="tab-btn" onclick="filterCategory('other', this)">기타 게임 (팬메이드 등)</button>
+        </div>
+
+        <!-- 닌텐도 게임 -->
+        <div class="section-box filter-item" data-category="nintendo">
+          <h3>1. 닌텐도 게임 (1세대 ~ 9세대 및 주요 외전)</h3>
+          <p>버튼을 누르면 각 타이틀의 <strong>포켓몬 공식 사이트</strong>로 이동해 상세 정보를 확인할 수 있습니다.</p>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">1세대</span> 포켓몬스터 레드·그린·블루·피카츄 (관동지방)</h4>
+            <p>1996년 게임보이로 출시된 포켓몬 역사의 시작점입니다. 151마리의 초기 포켓몬과 스타팅(이상해씨·파이리·꼬부기)이 등장합니다. 일본 관동지역 모티브의 관동지방에서 진행됩니다. </p>
+            <a href="https://pokemonkorea.co.kr/game" target="_blank" class="link-btn">공식 게임 목록 보기 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">2세대</span> 포켓몬스터 금·은·크리스탈 (성도지방)</h4>
+            <p>100마리의 신규 포켓몬과 밤낮 시간 개념, 교배 시스템이 추가되었으며 일본 간사이, 츄부 지역 모티브의 성도지방에서 진행됩니다. 엔딩 후 1세대 관동지방까지 여행할 수 있는 명작입니다.</p>
+            <a href="https://pokemonkorea.co.kr/game" target="_blank" class="link-btn">공식 게임 목록 보기 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">3세대</span> 포켓몬스터 루비·사파이어·에메랄드 (호연지방) &amp; 파이어레드·리프그린</h4>
+            <p>게임보이 어드밴스로 그래픽이 대폭 발전했으며, 포켓몬의 '특성'과 '성격', 2대2 더블배틀 시스템이 처음 도입되었습니다. 일본 규슈, 오키나와 모티브의 호연지방에서 진행됩니다. </p>
+            <a href="https://pokemonkorea.co.kr/game" target="_blank" class="link-btn">공식 게임 목록 보기 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">4세대</span> 포켓몬스터 디아루가·펄기아·기라티나 (신오지방) &amp; 하트골드·소울실버</h4>
+            <p>닌텐도 DS로 출시되어 와이파이 통신 교환·대전 시대를 열었으며 일본 훗카이도 모티브의 신오지방에서 진행됩니다. 하트골드·소울실버는 2세대 리메이크작으로서 큰 사랑을 받았습니다.</p>
+            <a href="https://pokemonkorea.co.kr/bdsp" target="_blank" class="link-btn">리메이크(브다샤펄) 공식 사이트 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">5세대</span> 포켓몬스터 블랙·화이트 &amp; 블랙2·화이트2 (하나지방)</h4>
+            <p>엔딩 전까지 오직 신종 포켓몬만 등장하는 파격적인 구성과 깊이 있는 스토리, 최초의 정식 후속작(블랙2·화이트2)을 선보인 세대입니다. 미국 주요 지역 모티브의 하나지방에서 진행됩니다. </p>
+            <a href="https://pokemonkorea.co.kr/game" target="_blank" class="link-btn">공식 게임 목록 보기 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">6세대</span> 포켓몬스터 X·Y (칼로스지방) &amp; 오메가루비·알파사파이어</h4>
+            <p>본가 시리즈 최초로 풀 3D 그래픽을 도입했으며, 배틀 중 일시적으로 한계를 초월해 진화하는 '메가진화'가 등장했습니다. 프랑스 모티브의 칼로스지방에서 진행됩니다. </p>
+            <a href="https://pokemonkorea.co.kr/game/view/5244?cate2=7&sword=" target="_blank" class="link-btn">X·Y 공식 사이트 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">7세대</span> 포켓몬스터 썬·문 &amp; 울트라썬·울트라문 (알로라지방) &amp; 레츠고! 피카츄·이브이</h4>
+            <p>체육관 대신 '섬 순례'를 진행하며, 기존 포켓몬이 환경에 적응해 모습이 변한 '리전 폼'이 존재하는 하와이 모티브의 알로라지방에서 진행됩니다. 스위치 입문작으로 '레츠고!'시리즈가 출시되었습니다.</p>
+            <a href="https://www.pokemonkorea.co.kr/ultrasun_moon" target="_blank" class="link-btn">울트라썬·울트라문 공식 사이트 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">8세대</span> 포켓몬스터 소드·실드 (가라르지방) &amp; 브릴리언트 다이아몬드·샤이닝 펄 &amp; LEGENDS 아르세우스</h4>
+            <p>닌텐도 스위치 첫 정식 본가로 '다이맥스' 거대화 배틀과 넓은 와일드에리어를 도입했으며, 영국 잉글랜드 모티브의 가라르지방에서 진행됩니다. 액션 RPG 'LEGENDS 아르세우스'로 큰 호평을 받았습니다.</p>
+            <a href="https://pokemonkorea.co.kr/sword_shield" target="_blank" class="link-btn">소드·실드 공식 사이트 &rarr;</a>
+            <a href="https://pokemonkorea.co.kr/legends_arceus" target="_blank" class="link-btn">LEGENDS 아르세우스 공식 사이트 &rarr;</a>
+          </div>
+
+          <div class="card-item">
+            <h4><span class="gen-badge">9세대</span> 포켓몬스터 스칼렛·바이올렛 (팔데아지방) &amp; Pokémon LEGENDS Z-A</h4>
+            <p>시리즈 최초의 완전 오픈월드 본가 타이틀과 '테라스탈' 시스템을 선보였으며, 스페인과 포르투칼 주변 지역 모티브의 팔데아지방에서 진행됩니다. 칼로스지방 미르시티를 무대로 한 'LEGENDS Z-A'로 이어집니다.</p>
+            <a href="https://pokemonkorea.co.kr/sv" target="_blank" class="link-btn">스칼렛·바이올렛 공식 사이트 &rarr;</a>
+            <a href="https://pokemonkorea.co.kr/legends_z-a" target="_blank" class="link-btn">LEGENDS Z-A 공식 사이트 &rarr;</a>
+          </div>
+        </div>
+
+        <!-- 카드게임 분류 -->
+        <div class="section-box filter-item" data-category="tcg">
+          <h3>2. 포켓몬 카드 게임 (TCG)</h3>
+          <div class="card-item">
+            <h4>실물 포켓몬 카드 게임 (TCG)</h4>
+            <p>60장의 덱을 구성해 상대와 대전하는 전략 트레이딩 카드 게임이자, 희귀 일러스트 카드를 모으는 수집 문화로도 인기가 높습니다.</p>
+            <a href="https://pokemoncard.co.kr/main" target="_blank" class="link-btn">카드 공식 사이트 &rarr;</a>
+          </div>
+          <div class="card-item">
+            <h4>포켓몬 카드 게임 Pocket (모바일 앱)</h4>
+            <p>매일 무료로 확장팩을 뜯어 카드를 수집하고, 간편화된 규칙으로 빠르게 대전할 수 있어 입문자가 TCG를 접하기 가장 좋습니다.</p>
+          </div>
+        </div>
+
+        <!-- 기타 게임 (모바일·팬메이드 게임 등) -->
+        <div class="section-box filter-item" data-category="other">
+          <h3>3. 기타 게임 (모바일 및 팬메이드 게임)</h3>
+          <div class="card-item">
+            <h4>Pokémon GO (위치 기반 AR 모바일 게임)</h4>
+            <p>현실 세계를 걸어 다니며 야생 포켓몬을 포획하고 레이드 배틀을 즐기는 글로벌 히트 모바일 게임입니다.</p>
+          </div>
+          <div class="card-item">
+            <h4>Pokémon UNITE (5대5 팀 전략 배틀)</h4>
+            <p>닌텐도 스위치와 스마트폰에서 무료로 즐길 수 있는 실시간 팀 파이트(MOBA) 장르의 게임입니다. 서비스 종료를 앞두고 있습니다. </p>
+          </div>
+          <div class="card-item">
+            <h4>팬메이드 게임 (포켓로그 / 쇼다운 등)</h4>
+            <p>
+              공식 게임 외에도 전 세계 팬들이 제작한 2차 창작 웹게임이 활발합니다. 로그라이크 방식으로 끝없이 배틀을 즐기는 
+              <strong>포켓로그(PokéRogue)</strong>나, 육성 과정 없이 즉시 대전 시뮬레이션을 해볼 수 있는 <strong>포켓몬 쇼다운(Pokémon Showdown)</strong> 등이 대표적입니다.
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <aside id="right">
+        <h3>List</h3>
+        <ul>
+          <li><a href="index.html">메인 로비</a></li>
+          <li><a href="ip.html">IP 소개</a></li>
+          <li><a href="anime.html">애니메이션</a></li>
+          <li><a href="game.html">게임 (닌텐도/TCG)</a></li>
+          <li><a href="culture.html">문화 &amp; 굿즈</a></li>
+          <li><a href="etc.html">기타 (2027 신작)</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer id="bottom">
+      컴퓨터소프트웨어전공 22222182 | 포켓몬 입문 소개 웹 프로젝트
+    </footer>
+  </div>
+</body>
+</html>

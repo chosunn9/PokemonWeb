@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokemon Introduce Web - 애니메이션</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="wrapper">
+    <header id="top">
+      <h1><a href="index.html">Pokemon</a></h1>
+      <p>입문자를 위한 포켓몬 IP 한눈에 보기 (Introduce Web)</p>
+    </header>
+
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">메인</a></li>
+        <li><a href="ip.html">IP 소개</a></li>
+        <li><a href="anime.html" class="active">애니</a></li>
+        <li><a href="game.html">게임</a></li>
+        <li><a href="culture.html">문화</a></li>
+        <li><a href="etc.html">기타</a></li>
+      </ul>
+    </nav>
+
+    <div id="middle">
+      <main id="left">
+        <h2 class="page-title">포켓몬스터 애니메이션 &amp; 극장판</h2>
+
+        <!-- 필터 -->
+        <div class="tab-group">
+          <button type="button" class="tab-btn active-tab" onclick="filterCategory('all', this)">전체 보기</button>
+          <button type="button" class="tab-btn" onclick="filterCategory('tv', this)">TV 시리즈 (8개)</button>
+          <button type="button" class="tab-btn" onclick="filterCategory('movie', this)">극장판 (23편)</button>
+        </div>
+
+        <!-- 애니메이션 정리 -->
+        <div class="section-box filter-item" data-category="tv">
+          <h3>1. TV 애니메이션 시리즈별 정리</h3>
+          <p>TV 애니메이션은 지우가 주인공으로 출연하는 7개 시리즈와 새로운 주인공 리코의 시리즈 1개로 총 8개 작품으로 나뉩니다.</p>
+
+          <div class="card-item">
+            <h4>① 1997년 포켓몬스터 (무인편 / 관동·오렌지제도·성도지방)</h4>
+            <p>태초마을의 지우가 피카츄를 파트너로 맞아 포켓몬 마스터를 꿈꾸며 여행을 떠나는 기념비적인 첫 번째 시리즈입니다.</p>
+          </div>
+
+          <div class="card-item">
+            <h4>② 포켓몬스터 AG (호연지방 &amp; 배틀프론티어)</h4>
+            <p>새로운 동료 봄이, 정인과 함께 호연지방을 모험하며, 체육관 배틀뿐 아니라 '포켓몬 콘테스트'가 새롭게 등장한 시리즈입니다.</p>
+          </div>
+
+          <div class="card-item">
+            <h4>③ 포켓몬스터 DP (신오지방)</h4>
+            <p>히로인 빛나와 라이벌 진철이 등장하며, 탄탄한 세계관 설정으로 포켓몬 시리즈 역대 최고 수준의 완성도를 자랑하는 시리즈입니다.</p>
+          </div>
+
+          <div class="card-item">
+            <h4>④ 포켓몬스터 베스트위시 (하나지방)</h4>
+            <p>관동·성도 등 기존 지방과 멀리 떨어진 하나지방을 무대로 덴트, 아이리스와 함께 완전히 새로운 포켓몬들을 만나는 모험입니다.</p>
+          </div>
+
+          <div class="card-item">
+            <h4>⑤ 포켓몬스터 XY (칼로스지방)</h4>
+            <p>기존 진화를 뛰어넘는 '메가진화'와 개굴닌자와의 '유대진화', 세레나, 시트론,유리카와의 여정을 박진감 넘치는 배틀 작화로 그려낸 인기 시리즈입니다.</p>
+          </div>
+
+          <div class="card-item">
+            <h4>⑥ 포켓몬스터 썬&amp;문 (알로라지방)</h4>
+            <p>휴양지 분위기의 알로라지방에서 포켓몬 스쿨 친구들과 일상을 보내며, 지우가 마침내 첫 공식 리그 우승을 차지하는 작품입니다.</p>
+          </div>
+
+          <div class="card-item">
+            <h4>⑦ 포켓몬스터 W (전 세계 모든 지방)</h4>
+            <p>채박사 연구소의 연구원이 된 지우와 고우가 전 세계를 누비며, 지우가 세계 최강자 단델을 꺾고 월드 챔피언에 등극하는 대단원입니다.</p>
+          </div>
+
+          <div class="card-item">
+            <h4>⑧ 2023년 포켓몬스터 (리코와 로드의 모험)</h4>
+            <p>지우의 은퇴 후 새로운 더블 주인공 리코와 로드가 비행선 '브레이브 담청호'를 타고 전 세계의 비밀을 찾아 떠나는 최신작입니다.</p>
+          </div>
+        </div>
+
+        <!-- 극장판 정리 -->
+        <div class="section-box filter-item" data-category="movie">
+          <h3>2. 극장판 시리즈 (출시 순서 전체 정리)</h3>
+          <p>첫 극장판부터 최신작까지 순서대로 간단히 정리했습니다.</p>
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th style="width: 55px;">순서</th>
+                <th style="width: 225px;">극장판 제목</th>
+                <th>간단 소개</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1기</td>
+                <td><strong>뮤츠의 역습</strong></td>
+                <td>인간에 의해 복제된 최강의 포켓몬 뮤츠와 지우·피카츄의 대결을 그린 기념비적 첫 극장판</td>
+              </tr>
+              <tr>
+                <td>2기</td>
+                <td><strong>루기아의 탄생</strong></td>
+                <td>전설의 새 포켓몬(프리져, 썬더, 파이어)의 균형이 무너지며 바다의 신 루기아가 깨어나는 이야기</td>
+              </tr>
+              <tr>
+                <td>3기</td>
+                <td><strong>결정탑의 제왕 앤테이</strong></td>
+                <td>안농의 힘으로 만들어낸 결정탑 속에서 아빠를 그리워하는 소녀와 전설의 포켓몬 앤테이의 모험</td>
+              </tr>
+              <tr>
+                <td>4기</td>
+                <td><strong>세레비 시간을 초월한 만남</strong></td>
+                <td>40년 전 과거에서 온 소년과 숲의 수호신 세레비를 밀렵꾼으로부터 지켜내는 시간 여행 스토리</td>
+              </tr>
+              <tr>
+                <td>5기</td>
+                <td><strong>물의 도시의 수호신 라티아스와 라티오스</strong></td>
+                <td>아름다운 물의 도시 알토마레를 지키는 남매 전설 포켓몬 라티아스, 라티오스의 감동적인 이야기</td>
+              </tr>
+              <tr>
+                <td>6기</td>
+                <td><strong>아름다운 소원의 별 지라치</strong></td>
+                <td>천년에 단 7일 동안만 깨어나 소원을 이루어주는 환상의 포켓몬 지라치와 정인의 우정</td>
+              </tr>
+              <tr>
+                <td>7기</td>
+                <td><strong>열공의 방문자 테오키스</strong></td>
+                <td>운석과 함께 지구에 온 우주 포켓몬 테오키스와 천공의 수호자 레쿠쟈의 박진감 넘치는 충돌</td>
+              </tr>
+              <tr>
+                <td>8기</td>
+                <td><strong>뮤와 파동의 용사 루카리오</strong></td>
+                <td>수백년 전 봉인에서 깨어난 루카리오가 지우와 함께 세계의 시작의 나무로 향하는 판타지 이야기</td>
+              </tr>
+              <tr>
+                <td>9기</td>
+                <td><strong>포켓몬 레인저와 바다의 왕자 마나피</strong></td>
+                <td>바다의 왕자 마나피를 해적 팬텀으로부터 지켜내고 해저 신전으로 돌려보내는 해양 모험</td>
+              </tr>
+              <tr>
+                <td>10기</td>
+                <td><strong>디아루가 VS 펄기아 VS 다크라이(추천)</strong></td>
+                <td>시간의 신 디아루가와 공간의 신 펄기아의 격돌 속에서 마을을 지키려는 다크라이의 활약</td>
+              </tr>
+              <tr>
+                <td>11기</td>
+                <td><strong>기라티나와 하늘의 꽃다발 쉐이미</strong></td>
+                <td>반전 세계의 주인 기라티나와 감사 포켓몬 쉐이미가 함께 위기를 헤쳐 나가는 이야기</td>
+              </tr>
+              <tr>
+                <td>12기</td>
+                <td><strong>아르세우스 초극의 시공으로(추천)</strong></td>
+                <td>세상을 창조한 환상의 포켓몬 아르세우스의 분노를 풀기 위해 과거로 시간 이동을 떠나는 대서사시</td>
+              </tr>
+              <tr>
+                <td>13기</td>
+                <td><strong>환영의 패왕 조로아크</strong></td>
+                <td>환영을 만들어내는 조로아크와 어린 조로아를 지키기 위해 악당에 맞서는 지우 일행의 활약</td>
+              </tr>
+              <tr>
+                <td>14기</td>
+                <td><strong>비크티니와 흑/백의 영웅 제크로무/레시라무</strong></td>
+                <td>승리를 부르는 포켓몬 비크티니의 힘을 노리는 야망에 맞서 두 전설의 용이 깨어나는 2부작 극장판</td>
+              </tr>
+              <tr>
+                <td>15기</td>
+                <td><strong>큐레무 VS 성검사 케르디오</strong></td>
+                <td>최강의 드래곤 큐레무에게 도전했다가 얼어붙은 동료들을 구하기 위해 성장하는 케르디오의 이야기</td>
+              </tr>
+              <tr>
+                <td>16기</td>
+                <td><strong>신의 속도 게노세크트 뮤츠의 각성</strong></td>
+                <td>고대 화석에서 개조된 게노세크트 군단과 그들을 막기 위해 각성한 뮤츠의 초고속 공중전</td>
+              </tr>
+              <tr>
+                <td>17기</td>
+                <td><strong>파괴의 포켓몬과 디안시</strong></td>
+                <td>광석 나라의 공주 디안시가 생명의 포켓몬 제르네아스를 찾아 떠나는 여정과 이벨타르의 위협</td>
+              </tr>
+              <tr>
+                <td>18기</td>
+                <td><strong>후파: 광륜의 초마신</strong></td>
+                <td>링으로 무엇이든 소환하는 후파의 봉인된 그림자가 풀려나며 수많은 전설의 포켓몬들이 격돌하는 작품</td>
+              </tr>
+              <tr>
+                <td>19기</td>
+                <td><strong>볼케니온: 기계왕국의 비밀</strong></td>
+                <td>인간을 싫어하는 볼케니온과 인조 포켓몬 마기아나를 구하기 위해 기계왕국에 맞서는 모험</td>
+              </tr>
+              <tr>
+                <td>리메이크</td>
+                <td><strong>뮤츠의 역습 EVOLUTION</strong></td>
+                <td>극장판 1기 '뮤츠의 역습'을 풀 3D CG 애니메이션 기술로 새롭게 리메이크한 작품</td>
+              </tr>
+              <tr>
+                <td>20기</td>
+                <td><strong>너로 정했다!</strong></td>
+                <td>애니 20주년 기념작. 지우와 피카츄의 첫 만남부터 칠색조를 찾아 떠나는 여정을 재구성한 입문 추천작</td>
+              </tr>
+              <tr>
+                <td>21기</td>
+                <td><strong>모두의 이야기</strong></td>
+                <td>바람 축제가 열리는 도시에서 각기 다른 고민을 가진 사람들이 포켓몬과 함께 용기를 얻는 군상극</td>
+              </tr>
+              <tr>
+                <td>23기</td>
+                <td><strong>정글의 아이, 코코</strong></td>
+                <td>포켓몬의 손에 자란 소년 코코와 그를 키운 환상의 포켓몬 자루도의 뜨거운 가족애를 그린 감동작</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+
+      <aside id="right">
+        <h3>List</h3>
+        <ul>
+          <li><a href="index.html">메인 로비</a></li>
+          <li><a href="ip.html">IP 소개</a></li>
+          <li><a href="anime.html">애니메이션</a></li>
+          <li><a href="game.html">게임 (닌텐도/TCG)</a></li>
+          <li><a href="culture.html">문화 &amp; 굿즈</a></li>
+          <li><a href="etc.html">기타 (2027 신작)</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer id="bottom">
+      컴퓨터소프트웨어전공 22222182 | 포켓몬 입문 소개 웹 프로젝트
+    </footer>
+  </div>
+</body>
+</html>

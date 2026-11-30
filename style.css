@@ -1,70 +1,355 @@
+/* 전체 초기화 및 기본 글꼴 설정 */
 * {
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.header {
-    background-color: rgb(255, 0, 0);
-    color: white;
-    text-align: center;
-    padding: 30px 0;
+body {
+  font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+  background-color: #f4f4f4;
+  color: #222222;
+  line-height: 1.6;
 }
 
-.menu {
-    background-color: rgb(0, 0, 0);
-    display: flex;
-    margin: 0 auto;
+/* 중앙 정렬 컨테이너 */
+#wrapper {
+  width: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-left: 1px solid #dddddd;
+  border-right: 1px solid #dddddd;
 }
 
-.menu-item {
-    flex: 1;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    border-right: 1px solid white;
+/* 1. 상단 빨간색 뚜껑 영역 (#top) */
+#top {
+  background-color: #ff0000;
+  color: #ffffff;
+  text-align: center;
+  padding: 50px 20px;
 }
 
-.container {
-    margin: 0 auto;
-    display: flex;
+#top h1 a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 46px;
+  font-weight: bold;
+  letter-spacing: 2px;
 }
 
-.fastmenu {
-    flex: 3;
-    padding: 30px 30px;
+#top p {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: bold;
 }
 
-.fastmenu h2 {
-    color: rgb(255, 0, 0);
+/* 2. 검은색 띠 내비게이션 영역 */
+#main-nav {
+  background-color: #000000;
+  overflow: hidden;
+  border-top: 3px solid #111111;
+  border-bottom: 3px solid #111111;
 }
 
-.fast {
-    border: 1px solid rgb(255, 165, 165);
-    background-color: rgb(255, 240, 240);
-    padding: 20px;
-    margin-bottom: 20px;
+#main-nav ul {
+  list-style: none;
+  overflow: hidden;
 }
 
-.list {
-    flex: 1;
-    background-color: rgb(255, 240, 240);
-    padding: 30px 30px;
+/* 6개 메뉴 균등 분할 */
+#main-nav li {
+  float: left;
+  width: 16.666%;
+  text-align: center;
+  border-right: 1px solid #555555;
 }
 
-.list h3 {
-    color: rgb(255, 0, 0);
+#main-nav li:last-child {
+  border-right: none;
 }
 
-.list ul {
-    list-style: none;
+#main-nav li a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 15px 0;
+  font-size: 16px;
+  font-weight: bold;
 }
 
-.list li {
-    color: rgb(50, 50, 50);
+/* 반응 선택자(:hover) 및 현재 페이지 강조 클래스 */
+#main-nav li a:hover,
+#main-nav li a.active {
+  background-color: #3b3b3b;
+  color: #ffffff;
 }
 
-.footer {
-    background-color: rgb(150, 0, 0);
-    color: white;
-    padding: 20px;
-    text-align: center;
+/* 3. 중단 본문 및 사이드바 (One-True 레이아웃: float + overflow: hidden) */
+#middle {
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+/* 좌측 메인 콘텐츠 영역 */
+#left {
+  float: left;
+  width: 680px;
+  padding: 35px 30px;
+  min-height: 520px;
+  background-color: #ffffff;
+}
+
+/* 우측 사이드바 영역 */
+#right {
+  float: right;
+  width: 278px;
+  padding: 35px 25px;
+  min-height: 520px;
+  background-color: #fdf0f0;
+  border-left: 1px solid #f2dede;
+}
+
+/* 제목 및 텍스트 스타일 */
+.page-title {
+  color: #ff0000;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #ff0000;
+}
+
+.section-box {
+  margin-bottom: 28px;
+}
+
+.section-box h3 {
+  color: #111111;
+  font-size: 19px;
+  margin-bottom: 10px;
+  border-left: 5px solid #ff0000;
+  padding-left: 10px;
+}
+
+.section-box p {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #333333;
+}
+
+/* 바로가기 박스 */
+.shortcut-box {
+  display: block;
+  background-color: #fdf0f0;
+  border: 1px solid #e6b8b8;
+  padding: 22px 25px;
+  margin-bottom: 15px;
+  text-decoration: none;
+  color: #111111;
+}
+
+.shortcut-box:hover {
+  background-color: #fce2e2;
+  border-color: #ff0000;
+}
+
+.shortcut-box h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 5px;
+}
+
+.shortcut-box span {
+  font-size: 14px;
+  color: #666666;
+}
+
+/* 우측 사이드바 List 스타일 */
+#right h3 {
+  color: #ff0000;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+#right ul {
+  list-style: none;
+  padding-left: 15px;
+}
+
+#right ul li {
+  margin-bottom: 12px;
+}
+
+#right ul li a {
+  text-decoration: none;
+  color: #222222;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#right ul li a:hover {
+  color: #ff0000;
+  text-decoration: underline;
+}
+
+/* 표(Table) 스타일 */
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.info-table th,
+.info-table td {
+  border: 1px solid #cccccc;
+  padding: 9px 10px;
+  text-align: left;
+}
+
+.info-table th {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.info-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* 카테고리 필터 탭 버튼 (JS 연동) */
+.tab-group {
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.tab-btn {
+  float: left;
+  padding: 9px 16px;
+  margin-right: 6px;
+  background-color: #222222;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.tab-btn:hover,
+.tab-btn.active-tab {
+  background-color: #ff0000;
+}
+
+/* 카드 리스트 스타일 */
+.card-item {
+  border: 1px solid #dddddd;
+  background-color: #fafafa;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.card-item h4 {
+  font-size: 16px;
+  color: #cc0000;
+  margin-bottom: 6px;
+}
+
+.card-item p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.gen-badge {
+  display: inline-block;
+  background-color: #222222;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 2px 7px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.link-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  background-color: #222222;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  margin-right: 5px;
+  margin-top: 4px;
+}
+
+.link-btn:hover {
+  background-color: #ff0000;
+}
+
+/* HTML 입력 양식(Form) 스타일 */
+.form-box {
+  background-color: #fdf0f0;
+  border: 1px solid #e6b8b8;
+  padding: 18px;
+  margin-top: 15px;
+}
+
+.form-box fieldset {
+  border: 1px solid #cc9999;
+  padding: 15px;
+}
+
+.form-box legend {
+  font-weight: bold;
+  color: #cc0000;
+  padding: 0 8px;
+}
+
+.form-row {
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  display: inline-block;
+  width: 110px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-row input[type="text"],
+.form-row select {
+  padding: 6px;
+  width: 240px;
+  border: 1px solid #bbbbbb;
+}
+
+.submit-btn {
+  padding: 8px 18px;
+  background-color: #ff0000;
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #b30000;
+}
+
+/* 이미지 반응형 제어 */
+.responsive-img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #cccccc;
+  margin: 12px 0;
+}
+
+/* 4. 하단 푸터 영역 (#bottom) */
+#bottom {
+  background-color: #990000;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px 10px;
+  font-size: 14px;
+  font-weight: bold;
 }

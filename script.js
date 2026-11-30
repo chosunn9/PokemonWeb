@@ -1,63 +1,59 @@
-let menu1=document.querySelector("#menu1");
-let menu2=document.querySelector("#menu2");
-let menu3=document.querySelector("#menu3");
-let menu4=document.querySelector("#menu4");
-let menu5=document.querySelector("#menu5");
+// HTML 문서 로드 완료 후 실행 (window.onload 활용)
+window.onload = function () {
+  // 메인 페이지 입문자 성향 추천 폼 이벤트 처리
+  let recommendForm = document.getElementById("starter-form");
+  if (recommendForm) {
+    recommendForm.onsubmit = function (event) {
+      event.preventDefault(); // 기본 제출 새로고침 방지
 
-        //마우스 올렸을 때
-        menu1.addEventListener("mouseover", function(){
-        menu1.style.backgroundColor="gray";
-        });
-        menu2.addEventListener("mouseover", function(){
-        menu2.style.backgroundColor="gray";
-        });
-        menu3.addEventListener("mouseover", function(){
-        menu3.style.backgroundColor="gray";
-        });
-        menu4.addEventListener("mouseover", function(){
-        menu4.style.backgroundColor="gray";
-        });
-        menu5.addEventListener("mouseover", function(){
-        menu5.style.backgroundColor="gray";
-        });
+      let userName = document.getElementById("user-name").value;
+      let interest = document.getElementById("user-interest").value;
+      let resultBox = document.getElementById("recommend-result");
 
-        //마우스 벗어났을 때
-        menu1.addEventListener("mouseout", function(){
-        menu1.style.backgroundColor="black";
-        });
-        menu2.addEventListener("mouseout", function(){
-        menu2.style.backgroundColor="black";
-        });
-        menu3.addEventListener("mouseout", function(){
-        menu3.style.backgroundColor="black";
-        });
-        menu4.addEventListener("mouseout", function(){
-        menu4.style.backgroundColor="black";
-        });
-        menu5.addEventListener("mouseout", function(){
-        menu5.style.backgroundColor="black";
-        });
+      if (userName === "") {
+        alert("닉네임을 입력해 주세요!");
+        return;
+      }
 
-let quick=document.querySelector("#quick");
+      let message = "";
+      if (interest === "anime") {
+        message = userName + "님께는 [애니메이션 페이지]의 '2023년 포켓몬스터' 시리즈나 극장판 '너로 정했다!' 감상을 추천합니다!";
+      } else if (interest === "game") {
+        message = userName + "님께는 [게임 페이지]의 9세대 '포켓몬스터 스칼렛·바이올렛' 또는 모바일 '포켓몬 카드 게임 Pocket'을 추천합니다!";
+      } else if (interest === "goods") {
+        message = userName + "님께는 [문화 페이지]에서 '포켓몬 스토어 온라인'과 팝업스토어 정보를 확인해 보시는 것을 추천합니다!";
+      } else {
+        message = userName + "님께는 [IP 소개 페이지]에서 포켓몬의 역사와 세계 1위 기록부터 가볍게 둘러보시는 것을 추천합니다!";
+      }
 
-        //마우스 올렸을 때
-        quick.addEventListener("mouseover", function(){
-        quick.style.backgroundColor="skyblue";
-        });
+      resultBox.innerHTML = "<strong>[입문 추천 결과]</strong> " + message;
+      resultBox.style.padding = "12px";
+      resultBox.style.marginTop = "12px";
+      resultBox.style.backgroundColor = "#ffffff";
+      resultBox.style.border = "1px solid #ff0000";
+    };
+  }
+};
 
-        //마우스 벗어났을 때
-        quick.addEventListener("mouseout", function(){
-        quick.style.backgroundColor="white";
-        });
+// 게임 페이지 및 애니 페이지 카테고리 필터 함수
+function filterCategory(category, btnElement) {
+  let items = document.querySelectorAll(".filter-item");
+  let buttons = document.querySelectorAll(".tab-btn");
 
-let quick2=document.querySelector("#quick2");
+  // 버튼 활성화 스타일 초기화 및 적용
+  for (let i = 0; i < buttons.length; i++) {
+    buttons[i].classList.remove("active-tab");
+  }
+  if (btnElement) {
+    btnElement.classList.add("active-tab");
+  }
 
-        //마우스 올렸을 때
-        quick2.addEventListener("mouseover", function(){
-        quick2.style.backgroundColor="skyblue";
-        });
-
-        //마우스 벗어났을 때
-        quick2.addEventListener("mouseout", function(){
-        quick2.style.backgroundColor="white";
-        });
+  // 선택한 카테고리만 화면에 표시
+  for (let i = 0; i < items.length; i++) {
+    if (category === "all" || items[i].getAttribute("data-category") === category) {
+      items[i].style.display = "block";
+    } else {
+      items[i].style.display = "none";
+    }
+  }
+}

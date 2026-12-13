@@ -8,16 +8,14 @@
 </head>
 <body>
   <div id="wrapper">
-    <!-- 몬스터볼 뚜껑 -->
     <header id="top">
       <h1><a href="index.html">Pokemon</a></h1>
       <p>입문자를 위한 포켓몬 IP 한눈에 보기 (Introduce Web)</p>
     </header>
 
-    <!-- 몬스터볼 검은 띠, 네비 -->
     <nav id="main-nav">
       <ul>
-        <li><a href="index.html" class="active">메인</a></li>
+        <li><a class="active" href="index.html">메인</a></li>
         <li><a href="ip.html">IP 소개</a></li>
         <li><a href="anime.html">애니</a></li>
         <li><a href="game.html">게임</a></li>
@@ -26,32 +24,30 @@
       </ul>
     </nav>
 
-    <!-- 바로가기 -->
     <div id="middle">
       <main id="left">
         <h2 class="page-title">안내</h2>
+
         <div class="section-box">
           <p>
-            방대한 설정과 정보 때문에 포켓몬 입문을 망설이셨나요? 이곳은 
+            방대한 설정과 정보 때문에 포켓몬 입문을 망설이셨나요? 이곳은
             <strong>입문자에게 최적화</strong>된 정보를 전달하는 입문자 전용 안내 웹페이지입니다.
           </p>
         </div>
 
-        <!-- 바로가기 -->
         <div class="section-box">
           <h3>바로가기</h3>
-          <a href="https://pokemonkorea.co.kr/pokedex" target="_blank" class="shortcut-box">
+          <a class="shortcut-box" href="https://pokemonkorea.co.kr/pokedex" target="_blank">
             <h4>1. 포켓몬 전국도감 바로가기 &rarr;</h4>
             <span>1000종이 넘는 포켓몬 총 목록 보러가기.</span>
           </a>
 
-          <a href="https://pokemonkorea.co.kr/" target="_blank" class="shortcut-box">
+          <a class="shortcut-box" href="https://pokemonkorea.co.kr/" target="_blank">
             <h4>2. 포켓몬 공식 사이트 바로가기 &rarr;</h4>
             <span>포켓몬 코리아의 공식 정보 보러가기.</span>
           </a>
         </div>
 
-        <!-- form 활용 입문자 맞춤 가이드 -->
         <div class="section-box">
           <h3>나에게 맞는 포켓몬 입문 코스 찾기</h3>
           <div class="form-box">
@@ -60,7 +56,7 @@
                 <legend>입문자 취향 선택</legend>
                 <div class="form-row">
                   <label for="user-name">닉네임</label>
-                  <input type="text" id="user-name" name="user-name" placeholder="예: 지우">
+                  <input id="user-name" name="user-name" type="text" placeholder="예: 지우">
                 </div>
                 <div class="form-row">
                   <label for="user-interest">관심 분야</label>
@@ -71,7 +67,7 @@
                     <option value="goods">다양한 굿즈와 팝업에 관심이 있어요 (문화)</option>
                   </select>
                 </div>
-                <button type="submit" class="submit-btn">입문 코스 추천받기</button>
+                <button class="submit-btn" type="submit">입문 코스 추천받기</button>
               </fieldset>
             </form>
             <div id="recommend-result"></div>
@@ -79,7 +75,6 @@
         </div>
       </main>
 
-      <!-- 사이드바 -->
       <aside id="right">
         <h3>List</h3>
         <ul>
@@ -93,9 +88,8 @@
       </aside>
     </div>
 
-    <!-- 푸터 -->
     <footer id="bottom">
-      컴퓨터소프트웨어전공 22222182 | 포켓몬 입문 소개 웹 프로젝트
+      컴퓨터소프트웨어전공 22222182 | 포켓몬 입문 소개 웹 페이지
     </footer>
   </div>
 </body>

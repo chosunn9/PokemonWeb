@@ -21,9 +21,9 @@ function filterCategory(category, btnElement) {
 function buildRecommendationText(nickname, interestKey) {
   switch (interestKey) {
     case "anime":
-      return nickname + "님께는 [애니메이션 페이지]의 '2023년 포켓몬스터' 시리즈나 극장판 '너로 정했다!' 감상을 추천합니다!";
+      return nickname + "님께는 [애니메이션 페이지]에서 지우의 모험, 특히 극장판 감상을 추천합니다!";
     case "game":
-      return nickname + "님께는 [게임 페이지]의 9세대 '포켓몬스터 스칼렛·바이올렛' 또는 모바일 '포켓몬 카드 게임 Pocket'을 추천합니다!";
+      return nickname + "님께는 [게임 페이지]의 9세대 '포켓몬스터 스칼렛·바이올렛' 또는 모바일 '포켓몬 GO'를 추천합니다!";
     case "goods":
       return nickname + "님께는 [문화 페이지]에서 '포켓몬 스토어 온라인'과 팝업스토어 정보를 확인해 보시는 것을 추천합니다!";
     default:
